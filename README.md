@@ -1,4 +1,7 @@
 ## Hi there 👋
+I enjoy building things using low level languages.
+
+Currently, I am learning more about web development.
 
 <!--
 **Tepoys/tepoys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
